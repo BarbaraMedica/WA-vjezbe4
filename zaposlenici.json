@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "ime": "Ivan",
+    "prezime": "Ivić",
+    "godine_staža": 5,
+    "pozicija": "programer"
+  },
+  {
+    "id": 2,
+    "ime": "Karlo",
+    "prezime": "Kovač",
+    "godine_staža": 10,
+    "pozicija": "voditelj"
+  },
+  {
+    "id": 3,
+    "ime": "Marko",
+    "prezime": "Marić",
+    "godine_staža": 2,
+    "pozicija": "dizajner"
+  },
+    {
+        "id": 4,
+        "ime": "Ana",
+        "prezime": "Anić",
+        "godine_staža": 7,
+        "pozicija": "programer"
+    }
+]
